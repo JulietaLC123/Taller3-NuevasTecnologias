@@ -1,0 +1,68 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+  padding-top: 50px;
+}
+
+h1 {
+  text-align: center;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+#project-form {
+  text-align: center;
+}
+
+#project-form input {
+  padding: 10px;
+  margin-right: 10px;
+  font-size: 1rem;
+}
+
+#project-form button {
+  padding: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+}
+
+#project-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.project-item {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.project-item h3 {
+  margin: 0;
+}
+
+.project-item button {
+  background-color: #f44336;
+  color: white;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.project-item button:hover {
+  background-color: #d32f2f;
+}

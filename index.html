@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Proyectos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Gestión de Proyectos</h1>
+
+    <!-- Formulario para crear un nuevo proyecto -->
+    <section id="project-form">
+      <h2>Crear Proyecto</h2>
+      <input type="text" id="project-name" placeholder="Nombre del Proyecto">
+      <button onclick="createProject()">Crear Proyecto</button>
+    </section>
+
+    <!-- Lista de proyectos -->
+    <section id="projects">
+      <h2>Proyectos</h2>
+      <ul id="project-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
